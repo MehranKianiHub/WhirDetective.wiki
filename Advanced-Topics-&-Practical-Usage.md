@@ -24,7 +24,7 @@ For a full list of formulas see lines 180–254 of `sensor_projection.py`[raw.g
 
 The baseline model implemented in `ml/models.py` is a 1‑D convolutional neural network (`BaselineBearingCNN`) consisting of **three** convolutional blocks. Each block applies a 1‑D convolution, batch normalisation and a ReLU activation, followed by an adaptive average pooling layer and a fully connected classifier[raw.githubusercontent.com](https://raw.githubusercontent.com/MehranKianiHub/WhirDetective/main/src/whirdetective/ml/models.py#:~:text=self,Linear%2864%2C%20num_classes%29%2C). The architecture is summarised in Fig. 1. Each convolutional layer progressively increases the number of feature maps (e.g. 32 → 64 → 128 filters). Adaptive average pooling compresses the temporal dimension to a fixed length irrespective of input size, and the flattened representation feeds into a linear layer that produces logits for each class. Temperature scaling and an abstention threshold are subsequently applied during calibration.
 
-![](https://github.com/MehranKianiHub/WhirDetective/blob/main/1.png)
+![](https://github.com/MehranKianiHub/WhirDetective/blob/main/2.png)
 _Figure 1 – Baseline CNN architecture used in WhirDetective. Each of the three convolutional blocks consists of a 1‑D convolution followed by ReLU and batch normalisation. Adaptive average pooling reduces the feature length before a fully connected classifier produces class probabilities._
 
 ### 2 Running the Baseline Workflow via the CLI
