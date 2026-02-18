@@ -1,6 +1,3 @@
-WhirDetective Machine Learning Project
-======================================
-
 objectives and context
 -----------------------------
 
